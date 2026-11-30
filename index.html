@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Avin Langroodi | Elite International Tutor</title>
+    <title>Avin Langroodi | International Tutor</title>
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <style>
@@ -34,7 +34,6 @@
         body.fa { direction: rtl; }
         body.en { direction: ltr; }
 
-        /* Background Lighting Effect */
         .bg-glow {
             position: fixed;
             top: -20%;
@@ -53,7 +52,6 @@
             padding: 20px;
         }
         
-        /* Language Switch */
         .lang-switch {
             position: absolute;
             top: 30px;
@@ -77,7 +75,6 @@
             box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
         }
 
-        /* Hero Section */
         .hero {
             text-align: center;
             padding: 160px 20px 100px;
@@ -115,7 +112,6 @@
             backdrop-filter: blur(10px);
         }
         
-        /* Sections */
         section { padding: 80px 0; }
         .section-title {
             text-align: center;
@@ -134,7 +130,6 @@
             margin: 15px auto 0;
         }
         
-        /* About */
         .about-text {
             text-align: justify;
             font-size: 1.1rem;
@@ -150,7 +145,6 @@
             font-weight: 600; 
         }
         
-        /* Services */
         .grid { 
             display: grid; 
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
@@ -190,7 +184,6 @@
             font-size: 1rem;
         }
         
-        /* Testimonials */
         .testimonials {
             padding: 80px 20px;
         }
@@ -227,7 +220,6 @@
             color: var(--primary-gold);
         }
         
-        /* Contact */
         .contact-box {
             text-align: center;
             background: var(--bg-card);
@@ -252,6 +244,8 @@
             transition: all 0.4s ease;
             margin-top: 20px;
             box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
+            border: none;
+            cursor: pointer;
         }
         .btn:hover { 
             transform: translateY(-3px);
@@ -267,7 +261,6 @@
             margin-top: 50px;
         }
 
-        /* Language Visibility */
         [lang-en], [lang-fa] { display: none; }
         body.en [lang-en] { display: block; }
         body.fa [lang-fa] { display: block; }
@@ -281,6 +274,7 @@
             .lang-switch { top: 20px; right: 20px; }
             body.fa .lang-switch { left: 20px; }
             .hero { padding: 120px 20px 60px; }
+            .contact-box { padding: 40px 20px; }
         }
     </style>
 </head>
@@ -293,8 +287,8 @@
         <h1 lang-en>Avin Langroodi</h1>
         <h1 lang-fa>آوین لنگرودی</h1>
         
-        <p lang-en>Elite International Tutor | Academic English & Subject Specialist</p>
-        <p lang-fa>معلم بین‌المللی نخبه | متخصص زبان آکادمیک و دروس تخصصی</p>
+        <p lang-en>International Tutor | Academic English & Subject Specialist</p>
+        <p lang-fa>معلم بین‌المللی | متخصص زبان آکادمیک و دروس تخصصی</p>
         
         <div class="badges">
             <span class="badge">🇺🇸 USA</span>
@@ -378,11 +372,19 @@
                 <p lang-en>Ready to elevate your English or need expert support with international school subjects? Contact me to book your <strong>Free 1-Hour Introductory & Consultation Session</strong>.</p>
                 <p lang-fa>آماده‌اید تا انگلیسی خود را ارتقا دهید یا به کمک تخصصی در دروس مدارس بین‌المللی نیاز دارید؟ برای رزرو <strong>جلسه آشنایی و مشاوره رایگان ۱ ساعته</strong> با من تماس بگیرید.</p>
                 
-                <p style="margin: 30px 0; font-size: 1.2rem; font-weight: 600; color: var(--light-gold);">
-                    📧 <a href="mailto:avinlangroodi4@gmail.com" style="color:var(--primary-gold); text-decoration:none;">avinlangroodi4@gmail.com</a><br>
-                    📱 <a href="https://wa.me/989174123428" style="color:var(--primary-gold); text-decoration:none;">+98 917 412 3428</a>
-                </p>
-                <a href="https://wa.me/989174123428" class="btn">
+                <div style="margin: 30px 0; font-size: 1.2rem; font-weight: 600;">
+                    <span lang-en>
+                        📧 <a href="mailto:avinlangroodi4@gmail.com?subject=Inquiry%20from%20Website&body=Hello%20Avin%2C%0A%0AI%20visited%20your%20website%20and%20I%20am%20interested%20in%20your%20tutoring%20services.%20I%20would%20like%20to%20book%20a%20free%20introductory%20session.%0A%0AThank%20you." style="color:var(--primary-gold); text-decoration:none;">avinlangroodi4@gmail.com</a><br>
+                        📱 <a href="https://wa.me/989174123428?text=Hello%20Avin%2C%20I%20visited%20your%20website%20and%20I%20am%20interested%20in%20your%20tutoring%20services.%20I%20would%20like%20to%20book%20a%20free%20introductory%20session." style="color:var(--primary-gold); text-decoration:none;">+98 917 412 3428</a>
+                    </span>
+                    <span lang-fa>
+                        📧 <a href="mailto:avinlangroodi4@gmail.com?subject=درخواست%20از%20سایت&body=سلام%20آوین،%0A%0Aمن%20از%20سایت%20شما%20دیدن%20کردم%20و%20به%20خدمات%20تدریس%20شما%20علاقه‌مند%20هستم.%20می‌خواهم%20یک%20جلسه%20آشنایی%20رایگان%20رزرو%20کنم.%0A%0Aبا%20تشکر." style="color:var(--primary-gold); text-decoration:none;">avinlangroodi4@gmail.com</a><br>
+                        📱 <a href="https://wa.me/989174123428?text=سلام%20آوین،%20من%20از%20سایت%20شما%20دیدن%20کردم%20و%20به%20خدمات%20تدریس%20شما%20علاقه‌مند%20هستم.%20می‌خواهم%20یک%20جلسه%20آشنایی%20رایگان%20رزرو%20کنم." style="color:var(--primary-gold); text-decoration:none;">+98 917 412 3428</a>
+                    </span>
+                </div>
+                
+                <!-- WhatsApp Button -->
+                <a href="https://wa.me/989174123428?text=Hello%20Avin%2C%20I%20visited%20your%20website%20and%20I%20am%20interested%20in%20your%20tutoring%20services.%20I%20would%20like%20to%20book%20a%20free%20introductory%20session." class="btn" id="waBtn">
                     <span lang-en>Book Your Free Session</span>
                     <span lang-fa>رزرو جلسه رایگان</span>
                 </a>
@@ -399,6 +401,7 @@
         function toggleLanguage() {
             const body = document.body;
             const btn = document.getElementById('langBtn');
+            const waBtn = document.getElementById('waBtn');
             
             if (body.classList.contains('en')) {
                 body.classList.remove('en');
@@ -406,14 +409,4 @@
                 body.setAttribute('lang', 'fa');
                 body.setAttribute('dir', 'rtl');
                 btn.innerText = 'English (EN)';
-            } else {
-                body.classList.remove('fa');
-                body.classList.add('en');
-                body.setAttribute('lang', 'en');
-                body.setAttribute('dir', 'ltr');
-                btn.innerText = 'فارسی (FA)';
-            }
-        }
-    </script>
-</body>
-                </html>
+                waBtn.href = "https://wa.me/989174123428?text=سلام%20آوین،%20من%20از%20سایت%20شما%20د
