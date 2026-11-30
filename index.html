@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avin Langaroudi | International English & Academic Tutor</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <style>
+        :root {
+            --primary: #1A252C; /* رنگ تیره‌تر و لوکس‌تر */
+            --secondary: #D4AF37; /* رنگ طلایی برای جذابیت بیشتر */
+            --light: #F4F6F8;
+            --text: #333;
+        }
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text);
+            background-color: var(--light);
+            line-height: 1.8;
+            transition: all 0.3s ease;
+        }
+        body.fa { direction: rtl; }
+        body.en { direction: ltr; }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Language Switch Button */
+        .lang-switch {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid var(--secondary);
+            color: var(--secondary);
+            padding: 8px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+            z-index: 100;
+            transition: all 0.3s;
+        }
+        body.fa .lang-switch { right: auto; left: 20px; }
+        .lang-switch:hover { background: var(--secondary); color: var(--primary); }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 100px 20px 80px;
+            border-radius: 0 0 30px 30px;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; color: var(--secondary); }
+        .hero p { font-size: 1.2rem; opacity: 0.9; max-width: 700px; margin: 0 auto 20px; }
+        .badges { margin-top: 30px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+        .badge {
+            background-color: rgba(255,255,255,0.05);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 1rem;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            color: #ddd;
+        }
+        
+        /* Sections */
+        section { padding: 60px 0; }
+        .section-title {
+            text-align: center;
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--secondary);
+            margin: 15px auto 0;
+        }
+        
+        /* About */
+        .about-text {
+            text-align: justify;
+            font-size: 1.1rem;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--secondary);
+        }
+        .highlight { color: var(--primary); font-weight: bold; background: #f9f4e6; padding: 0 5px; border-radius: 3px;}
+        
+        /* Services */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-bottom: 4px solid transparent;
+        }
+        .card:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-bottom: 4px solid var(--secondary);
+        }
+        .card h3 { color: var(--primary); margin-top: 0; font-size: 1.3rem; }
+        
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--primary);
+            color: white;
+            padding: 70px 20px;
+            border-radius: 30px;
+            margin-top: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .testimonials .section-title { color: white; }
+        .quote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .quote-card {
+            background: rgba(255,255,255,0.05);
+            padding: 25px;
+            border-radius: 15px;
+            font-style: italic;
+            position: relative;
+        }
+        body.en .quote-card { border-left: 4px solid var(--secondary); }
+        body.fa .quote-card { border-right: 4px solid var(--secondary); }
+        .quote-author {
+            display: block;
+            margin-top: 20px;
+            font-weight: bold;
+            font-style: normal;
+            color: var(--secondary);
+        }
+        
+        /* Contact */
+        .contact-box {
+            text-align: center;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: var(--primary);
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            margin-top: 20px;
+        }
+        .btn:hover { background-color: #bfa032; transform: scale(1.05); }
+        footer { text-align: center; padding: 30px; font-size: 0.9rem; color: #777; }
+
+        /* Language Visibility */
+        [lang-en], [lang-fa] { display: none; }
+        body.en [lang-en] { display: block; }
+        body.fa [lang-fa] { display: block; }
+        span[lang-en], span[lang-fa] { display: inline; }
+        h1[lang-en], h1[lang-fa], h2[lang-en], h2[lang-fa], h3[lang-en], h3[lang-fa] { display: none; }
+        body.en h1[lang-en], body.en h2[lang-en], body.en h3[lang-en] { display: block; }
+        body.fa h1[lang-fa], body.fa h2[lang-fa], body.fa h3[lang-fa] { display: block; }
+    </style>
+</head>
+<body class="en">
+
+    <div class="hero">
+        <button class="lang-switch" onclick="toggleLanguage()" id="langBtn">فارسی (FA)</button>
+        
+        <h1 lang-en>Avin Langaroudi</h1>
+        <h1 lang-fa>آوین لنگرودی</h1>
+        
+        <p lang-en>International English & Academic Tutor | Accent & Fluency Coach</p>
+        <p lang-fa>معلم بین‌المللی زبان انگلیسی و دروس مدرسه | مربی لهجه و مکالمه</p>
+        
+        <div class="badges">
+            <span class="badge">🇺🇸 USA</span>
+            <span class="badge">🇨🇦 Canada</span>
+            <span class="badge">🇦🇺 Australia</span>
+            <span class="badge">🇬🇧 UK</span>
+            <span class="badge">🇦🇪 UAE</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- About Section -->
+        <section id="about">
+            <h2 class="section-title" lang-en>About Me</h2>
+            <h2 class="section-title" lang-fa>درباره من</h2>
+            <div class="about-text">
+                <p lang-en>I am Avin Langaroudi, an educator with extensive experience living, studying, and teaching in the <span class="highlight">USA, Canada, Australia, UK, and UAE</span>. Having spent my childhood in the UAE, I possess a deep understanding of international cultures, school systems, and the specific challenges faced by expat families and students in the region.</p>
+                <p lang-fa>من آوین لنگرودی هستم، معلمی با تجربه گسترده زندگی، تحصیل و تدریس در <span class="highlight">آمریکا، کانادا، استرالیا، انگلیس و امارات</span>. با توجه به اینکه دوران کودکی خود را در امارات گذرانده‌ام، درک عمیقی از فرهنگ‌های بین‌المللی، سیستم‌های آموزشی و چالش‌های خاص خانواده‌ها و دانش‌آموزان در این منطقه دارم.</p>
+
+                <p lang-en>Currently, I work at a <span class="highlight">bilingual school</span> and have previously collaborated with <span class="highlight">Farshad Silent</span> (a renowned influencer and entrepreneur). My expertise bridges two worlds: helping professionals and content creators speak English fluently with native-like accents, and tutoring international school students in subjects like Math and Science.</p>
+                <p lang-fa>در حال حاضر، در یک <span class="highlight">مدرسه دوزبانه</span> مشغول به کار هستم و پیش از این با <span class="highlight">فرشاد سایلنت</span> (اینفلوئنسر و کارآفرین شناخته‌شده) همکاری داشته‌ام. تخصص من دو حوزه را پوشش می‌دهد: کمک به متخصصان و تولیدکنندگان محتوا برای صحبت کردن به انگلیسی روان با لهجه‌ای نزدیک به بومی، و تدریس دروس بین‌المللی (مانند ریاضی و علوم) به دانش‌آموزان.</p>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <h2 class="section-title" lang-en>Specialized Services</h2>
+            <h2 class="section-title" lang-fa>خدمات تخصصی</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3 lang-en>Content Creator Coaching</h3>
+                    <h3 lang-fa>مربیگری تولیدکنندگان محتوا</h3>
+                    <p lang-en>Struggling to tell a story or explain an event fluently in English? I help influencers and professionals structure their narratives, master pronunciation, and speak with absolute confidence on camera.</p>
+                    <p lang-fa>برای تعریف یک داستان یا توضیح یک واقعه به انگلیسی روان مشکل دارید؟ من به اینفلوئنسرها و متخصصان کمک می‌کنم تا روایت‌های خود را ساختاردهی کنند، تلفظ را مسلط شوند و با اعتماد به نفس کامل در دوربین صحبت کنند.</p>
+                </div>
+                <div class="card">
+                    <h3 lang-en>International School Subjects</h3>
+                    <h3 lang-fa>دروس مدارس بین‌المللی</h3>
+                    <p lang-en>Comprehensive tutoring for students in international schools. I teach Math, Science, and Social Studies in English, ensuring they excel in their curriculum and understand complex concepts easily.</p>
+                    <p lang-fa>تدریس جامع برای دانش‌آموزان مدارس بین‌المللی. من ریاضی، علوم و مطالعات اجتماعی را به زبان انگلیسی تدریس می‌کنم تا دانش‌آموزان در برنامه درسی خود بدرخشند و مفاهیم پیچیده را به راحتی درک کنند.</p>
+                </div>
+                <div class="card">
+                    <h3 lang-en>Accent & Fluency Mastery</h3>
+                    <h3 lang-fa>تسلط بر لهجه و روانی کلام</h3>
+                    <p lang-en>Tailored sessions for adults to master American, British, or Australian accents. We use real-life scenarios, movies, and music to make your English sound natural and effortless.</p>
+                    <p lang-fa>جلسات اختصاصی برای بزرگسالان جهت تسلط بر لهجه‌های آمریکایی، بریتانیایی یا استرالیایی. ما از سناریوهای واقعی، فیلم‌ها و موسیقی استفاده می‌کنیم تا انگلیسی شما طبیعی و بدون زحمت به نظر برسد.</p>
+                </div>
+                <div class="card">
+                    <h3 lang-en>Free Global Speaking Clubs</h3>
+                    <h3 lang-fa>باشگاه‌های مکالمه جهانی رایگان</h3>
+                    <p lang-en>My students are matched with peers from Ukraine and Colombia for free, live speaking sessions. It's the perfect environment to practice real English and build unshakable confidence.</p>
+                    <p lang-fa>دانش‌آموزان من برای جلسات مکالمه زنده و رایگان با همتایانی از اوکراین و کلمبیا مچ می‌شوند. این محیطی عالی برای تمرین انگلیسی واقعی و ساختن اعتماد به نفس تزلزل‌ناپذیر است.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <div class="testimonials">
+            <h2 class="section-title" lang-en>What My Students Say</h2>
+            <h2 class="section-title" lang-fa>شاگردان من چه می‌گویند</h2>
+            <div class="quote-grid">
+                <div class="quote-card">
+                    <p lang-en>"My language skills improved significantly with her. Don't hesitate to choose her. It's clear she knows how to treat each child and understands that every child is different, using various methods to ensure they understand."</p>
+                    <p lang-fa>"من زبانم با ایشون پیشرفت خیلی مشهودی کرد. در انتخاب ایشون شک نکنید. کاملا واضحه که میدونن چجوری باید با هر بچه رفتار کنند و طریقه فهمیدن بچه ها با هم متفاوته."</p>
+                    <span class="quote-author">- Narges Alavi</span>
+                </div>
+                <div class="quote-card">
+                    <p lang-en>"Thank you, Ms. Langaroudi, for your patience and cooperation. You always responded in the shortest time. Your attention to finishing the class, sending course articles, and full explanations shows your passion for teaching and professionalism."</p>
+                    <p lang-fa>"خیلی ممنونم از شما سرکار خانم لنگرودی بابت حوصله و همکاریتون با بنده. هر زمان که سوال داشتم تو کوتاه ترین زمان پاسخگو بودین. توجه به اتمام کلاس، ارسال مقالات درسی و توضیحات کامل، نشان از علاقه شما به تدریس و حرفه‌ای گری شماست."</p>
+                    <span class="quote-author">- Shahroor Sheikh Khan</span>
+                </div>
+                <div class="quote-card">
+                    <p lang-en>"Ms. Langaroudi is highly proficient and presents the material in the best possible way. My daughter was extremely satisfied. Wishing you success."</p>
+                    <p lang-fa>"خانم لنگرودی بسیار مسلط و مطالب را به بهترین شکل ارائه میدهند. دختر من که خیلی راضی بود. موفق باشین."</p>
+                    <span class="quote-author">- Raha Taghizadeh</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2 class="section-title" lang-en>Get in Touch</h2>
+            <h2 class="section-title" lang-fa>ارتباط با من</h2>
+            <div class="contact-box">
+                <p lang-en>Ready to elevate your English or need support with international school subjects? Contact me to book your <strong>Free 1-Hour Introductory & Consultation Session</strong>.</p>
+                <p lang-fa>آماده‌اید تا انگلیسی خود را ارتقا دهید یا به کمک در دروس مدارس بین‌المللی نیاز دارید؟ برای رزرو <strong>جلسه آشنایی و مشاوره رایگان ۱ ساعته</strong> با من تماس بگیرید.</p>
+                
+                <p style="margin: 30px 0; font-size: 1.2rem; font-weight: bold; color: var(--primary);">
+                    📧 Email: <a href="mailto:YOUR_EMAIL@gmail.com" style="color:var(--secondary); text-decoration:none;">YOUR_EMAIL@gmail.com</a><br>
+                    📱 WhatsApp: <a href="https://wa.me/971XXXXXXXXX" style="color:var(--secondary); text-decoration:none;">+971 XX XXX XXXX</a>
+                </p>
+                <a href="https://wa.me/971XXXXXXXXX" class="btn">
+                    <span lang-en>Message on WhatsApp</span>
+                    <span lang-fa>پیام در واتساپ</span>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <span lang-en>© 2024 Avin Langaroudi. All rights reserved.</span>
+        <span lang-fa>© ۲۰۲۴ آوین لنگرودی - تمامی حقوق محفوظ است.</span>
+    </footer>
+
+    <script>
+        function toggleLanguage() {
+            const body = document.body;
+            const btn = document.getElementById('langBtn');
+            
+            if (body.classList.contains('en')) {
+                body.classList.remove('en');
+                body.classList.add('fa');
+                body.setAttribute('lang', 'fa');
+                body.setAttribute('dir', 'rtl');
+                btn.innerText = 'English (EN)';
+            } else {
+                body.classList.remove('fa');
+                body.classList.add('en');
+                body.setAttribute('lang', 'en');
+                body.setAttribute('dir', 'ltr');
+                btn.innerText = 'فارسی (FA)';
+            }
+        }
+    </script>
+</body>
+</html>
