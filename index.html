@@ -16,9 +16,7 @@
             --text-muted: #94A3B8;
         }
         
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
 
         body {
             font-family: 'Vazirmatn', sans-serif;
@@ -46,11 +44,7 @@
             pointer-events: none;
         }
         
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 20px;
-        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
         
         .lang-switch {
             position: absolute;
@@ -95,13 +89,7 @@
             margin: 0 auto 30px; 
             letter-spacing: 0.5px;
         }
-        .badges { 
-            display: flex; 
-            justify-content: center; 
-            gap: 12px; 
-            flex-wrap: wrap; 
-            margin-top: 40px;
-        }
+        .badges { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 40px; }
         .badge {
             background: rgba(255, 255, 255, 0.02);
             padding: 8px 20px;
@@ -140,16 +128,9 @@
             backdrop-filter: blur(10px);
             box-shadow: 0 20px 40px rgba(0,0,0,0.3);
         }
-        .highlight { 
-            color: var(--primary-gold); 
-            font-weight: 600; 
-        }
+        .highlight { color: var(--primary-gold); font-weight: 600; }
         
-        .grid { 
-            display: grid; 
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
-            gap: 30px; 
-        }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
         .card {
             background: linear-gradient(145deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0.01) 100%);
             padding: 40px 30px;
@@ -173,26 +154,12 @@
             box-shadow: 0 15px 35px rgba(0,0,0,0.4);
         }
         .card:hover::before { opacity: 1; }
-        .card h3 { 
-            color: var(--light-gold); 
-            margin-top: 0; 
-            font-size: 1.4rem; 
-            margin-bottom: 15px;
-        }
-        .card p {
-            color: var(--text-muted);
-            font-size: 1rem;
-        }
+        .card h3 { color: var(--light-gold); margin-top: 0; font-size: 1.4rem; margin-bottom: 15px; }
+        .card p { color: var(--text-muted); font-size: 1rem; }
         
-        .testimonials {
-            padding: 80px 20px;
-        }
+        .testimonials { padding: 80px 20px; }
         .testimonials .section-title { color: var(--light-gold); }
-        .quote-grid { 
-            display: grid; 
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
-            gap: 30px; 
-        }
+        .quote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
         .quote-card {
             background: rgba(255, 255, 255, 0.02);
             padding: 30px;
@@ -212,13 +179,7 @@
             line-height: 1;
         }
         body.fa .quote-card::after { right: auto; left: 20px; }
-        .quote-author {
-            display: block;
-            margin-top: 20px;
-            font-weight: 600;
-            font-style: normal;
-            color: var(--primary-gold);
-        }
+        .quote-author { display: block; margin-top: 20px; font-weight: 600; font-style: normal; color: var(--primary-gold); }
         
         .contact-box {
             text-align: center;
@@ -229,9 +190,9 @@
             box-shadow: 0 0 50px rgba(212, 175, 55, 0.05);
             backdrop-filter: blur(10px);
         }
-        .contact-box p {
-            color: var(--text-muted);
-        }
+        .contact-box p { color: var(--text-muted); }
+        
+        /* دکمه اصلی */
         .btn {
             display: inline-block;
             background: linear-gradient(135deg, #D4AF37 0%, #BF953F 100%);
@@ -247,20 +208,11 @@
             border: none;
             cursor: pointer;
         }
-        .btn:hover { 
-            transform: translateY(-3px);
-            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4); 
-        }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4); }
         
-        footer { 
-            text-align: center; 
-            padding: 40px; 
-            font-size: 0.9rem; 
-            color: var(--text-muted); 
-            border-top: 1px solid rgba(255,255,255,0.05);
-            margin-top: 50px;
-        }
+        footer { text-align: center; padding: 40px; font-size: 0.9rem; color: var(--text-muted); border-top: 1px solid rgba(255,255,255,0.05); margin-top: 50px; }
 
+        /* مخفی کردن زبان غیرفعال */
         [lang-en], [lang-fa] { display: none; }
         body.en [lang-en] { display: block; }
         body.fa [lang-fa] { display: block; }
@@ -373,18 +325,19 @@
                 <p lang-fa>آماده‌اید تا انگلیسی خود را ارتقا دهید یا به کمک تخصصی در دروس مدارس بین‌المللی نیاز دارید؟ برای رزرو <strong>جلسه آشنایی و مشاوره رایگان ۱ ساعته</strong> با من تماس بگیرید.</p>
                 
                 <div style="margin: 30px 0; font-size: 1.2rem; font-weight: 600;">
+                    <!-- لینک های ایمیل و شماره که با تغییر زبان آپدیت میشوند -->
                     <span lang-en>
-                        📧 <a href="mailto:avinlangroodi4@gmail.com?subject=Inquiry%20from%20Website&body=Hello%20Avin%2C%0A%0AI%20visited%20your%20website%20and%20I%20am%20interested%20in%20your%20tutoring%20services.%20I%20would%20like%20to%20book%20a%20free%20introductory%20session.%0A%0AThank%20you." style="color:var(--primary-gold); text-decoration:none;">avinlangroodi4@gmail.com</a><br>
-                        📱 <a href="https://wa.me/989174123428?text=Hello%20Avin%2C%20I%20visited%20your%20website%20and%20I%20am%20interested%20in%20your%20tutoring%20services.%20I%20would%20like%20to%20book%20a%20free%20introductory%20session." style="color:var(--primary-gold); text-decoration:none;">+98 917 412 3428</a>
+                        📧 <a href="#" id="emailLink" style="color:var(--primary-gold); text-decoration:none;">avinlangroodi4@gmail.com</a><br>
+                        📱 <a href="#" id="waTextLink" style="color:var(--primary-gold); text-decoration:none;">+98 917 412 3428</a>
                     </span>
                     <span lang-fa>
-                        📧 <a href="mailto:avinlangroodi4@gmail.com?subject=درخواست%20از%20سایت&body=سلام%20آوین،%0A%0Aمن%20از%20سایت%20شما%20دیدن%20کردم%20و%20به%20خدمات%20تدریس%20شما%20علاقه‌مند%20هستم.%20می‌خواهم%20یک%20جلسه%20آشنایی%20رایگان%20رزرو%20کنم.%0A%0Aبا%20تشکر." style="color:var(--primary-gold); text-decoration:none;">avinlangroodi4@gmail.com</a><br>
-                        📱 <a href="https://wa.me/989174123428?text=سلام%20آوین،%20من%20از%20سایت%20شما%20دیدن%20کردم%20و%20به%20خدمات%20تدریس%20شما%20علاقه‌مند%20هستم.%20می‌خواهم%20یک%20جلسه%20آشنایی%20رایگان%20رزرو%20کنم." style="color:var(--primary-gold); text-decoration:none;">+98 917 412 3428</a>
+                        📧 <a href="#" id="emailLinkFa" style="color:var(--primary-gold); text-decoration:none;">avinlangroodi4@gmail.com</a><br>
+                        📱 <a href="#" id="waTextLinkFa" style="color:var(--primary-gold); text-decoration:none;">+98 917 412 3428</a>
                     </span>
                 </div>
                 
-                <!-- WhatsApp Button -->
-                <a href="https://wa.me/989174123428?text=Hello%20Avin%2C%20I%20visited%20your%20website%20and%20I%20am%20interested%20in%20your%20tutoring%20services.%20I%20would%20like%20to%20book%20a%20free%20introductory%20session." class="btn" id="waBtn">
+                <!-- دکمه اصلی که لینک آن با تغییر زبان آپدیت میشود -->
+                <a href="#" class="btn" id="waBtn">
                     <span lang-en>Book Your Free Session</span>
                     <span lang-fa>رزرو جلسه رایگان</span>
                 </a>
@@ -398,15 +351,37 @@
     </footer>
 
     <script>
+        // متن های آماده
+        const textEn = "Hello Avin, I visited your website and I am interested in your tutoring services. I would like to book a free introductory session.";
+        const textFa = "سلام آوین، من از سایت شما دیدن کردم و به خدمات تدریس شما علاقه‌مند هستم. می‌خواهم یک جلسه آشنایی رایگان رزرو کنم.";
+        
+        const emailSubjectEn = "Inquiry from Website";
+        const emailSubjectFa = "درخواست از سایت";
+        
+        const emailBodyEn = "Hello Avin,\n\nI visited your website and I am interested in your tutoring services. I would like to book a free introductory session.\n\nThank you.";
+        const emailBodyFa = "سلام آوین،\n\nمن از سایت شما دیدن کردم و به خدمات تدریس شما علاقه‌مند هستم. می‌خواهم یک جلسه آشنایی رایگان رزرو کنم.\n\nبا تشکر.";
+
+        function updateLinks(lang) {
+            const waLink = "https://wa.me/989174123428?text=" + encodeURIComponent(lang === 'fa' ? textFa : textEn);
+            const emailLink = "mailto:avinlangroodi4@gmail.com?subject=" + encodeURIComponent(lang === 'fa' ? emailSubjectFa : emailSubjectEn) + "&body=" + encodeURIComponent(lang === 'fa' ? emailBodyFa : emailBodyEn);
+
+            // آپدیت دکمه اصلی
+            document.getElementById('waBtn').href = waLink;
+            
+            // آپدیت لینک های متنی (هر دو حالت انگلیسی و فارسی که در HTML مخفی هستند)
+            document.getElementById('emailLink').href = emailLink;
+            document.getElementById('waTextLink').href = waLink;
+            document.getElementById('emailLinkFa').href = emailLink;
+            document.getElementById('waTextLinkFa').href = waLink;
+        }
+
         function toggleLanguage() {
             const body = document.body;
             const btn = document.getElementById('langBtn');
-            const waBtn = document.getElementById('waBtn');
             
             if (body.classList.contains('en')) {
                 body.classList.remove('en');
                 body.classList.add('fa');
                 body.setAttribute('lang', 'fa');
                 body.setAttribute('dir', 'rtl');
-                btn.innerText = 'English (EN)';
-                waBtn.href = "https://wa.me/989174123428?text=سلام%20آوین،%20من%20از%20سایت%20شما%20د
+                btn.inne
